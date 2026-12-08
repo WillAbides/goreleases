@@ -1,5 +1,416 @@
 [
  {
+  "version": "go1.27.5",
+  "stable": true,
+  "files": [
+   {
+    "filename": "go1.27.5.src.tar.gz",
+    "os": "",
+    "arch": "",
+    "version": "go1.27.5",
+    "sha256": "72b8bac669666b1a72706f0703babf8936f316183afd4cdc479adb2a59b34779",
+    "size": 35216288,
+    "kind": "source"
+   },
+   {
+    "filename": "go1.27.5.aix-ppc64.tar.gz",
+    "os": "aix",
+    "arch": "ppc64",
+    "version": "go1.27.5",
+    "sha256": "0ee01aca447191c33a35ccd7e9b79d258ec09ea8837df5da7e74efbde79de890",
+    "size": 69195575,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.darwin-amd64.tar.gz",
+    "os": "darwin",
+    "arch": "amd64",
+    "version": "go1.27.5",
+    "sha256": "830cfc7aa9cac957f03908131bee2a0e0e5d5b22f1596e2b5dcdd8740e1ee597",
+    "size": 71849432,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.darwin-amd64.pkg",
+    "os": "darwin",
+    "arch": "amd64",
+    "version": "go1.27.5",
+    "sha256": "bbb08a92a0f2be55a7223c6bd6856f2ef08943259fbb3544220d8087c974d636",
+    "size": 73306643,
+    "kind": "installer"
+   },
+   {
+    "filename": "go1.27.5.darwin-arm64.tar.gz",
+    "os": "darwin",
+    "arch": "arm64",
+    "version": "go1.27.5",
+    "sha256": "fc3e42ad253316ca380b8c79650e5949a2070035240bcba14020400eef19d2b0",
+    "size": 68324942,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.darwin-arm64.pkg",
+    "os": "darwin",
+    "arch": "arm64",
+    "version": "go1.27.5",
+    "sha256": "43fef1a7f943c66f787a6faa68e63214c8b7005fe68545fc98316150dd1dc2f8",
+    "size": 69651131,
+    "kind": "installer"
+   },
+   {
+    "filename": "go1.27.5.dragonfly-amd64.tar.gz",
+    "os": "dragonfly",
+    "arch": "amd64",
+    "version": "go1.27.5",
+    "sha256": "16261c72051ff883f7e9b979fbeeabb8b92049727e07bf08b6bc1b19b40673ae",
+    "size": 70373237,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.freebsd-386.tar.gz",
+    "os": "freebsd",
+    "arch": "386",
+    "version": "go1.27.5",
+    "sha256": "047308bd5196167b2ef6609a5b2eda4e0a6be529b3487c7a1cd427c08c263068",
+    "size": 68557798,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.freebsd-amd64.tar.gz",
+    "os": "freebsd",
+    "arch": "amd64",
+    "version": "go1.27.5",
+    "sha256": "b1df1ca97048c895fd50b3948847fc48a291f7dad477067d2f2ef612411ae368",
+    "size": 70449598,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.freebsd-arm.tar.gz",
+    "os": "freebsd",
+    "arch": "arm",
+    "version": "go1.27.5",
+    "sha256": "41c894d43ba39cf0a378c5ecbccb44def2a592c83614408ce68f89c10971f248",
+    "size": 68607699,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.freebsd-arm64.tar.gz",
+    "os": "freebsd",
+    "arch": "arm64",
+    "version": "go1.27.5",
+    "sha256": "0e1a965b7762d59a0d4dc76d0b67a22a28ee22d019831d80650df9598714a557",
+    "size": 66912002,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.illumos-amd64.tar.gz",
+    "os": "illumos",
+    "arch": "amd64",
+    "version": "go1.27.5",
+    "sha256": "6e8eec1971af0563e7e38d1b919dde002fbecb730ea95eb021f41b54cde3ed26",
+    "size": 70246225,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.linux-386.tar.gz",
+    "os": "linux",
+    "arch": "386",
+    "version": "go1.27.5",
+    "sha256": "55e419f43a03c4e560658ffc0ba28b4c7c1e0b7b609305bfc3afebf0f996e1c1",
+    "size": 68924004,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.linux-amd64.tar.gz",
+    "os": "linux",
+    "arch": "amd64",
+    "version": "go1.27.5",
+    "sha256": "174b28eaedab04ef98bf14ee72d24122d14f66fcde618c76028b61d9f88fff91",
+    "size": 70771336,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.linux-arm64.tar.gz",
+    "os": "linux",
+    "arch": "arm64",
+    "version": "go1.27.5",
+    "sha256": "6646f0fca41f88090aef3ebbfc2b93a80b33c329f16f8a140302809eea0ebbdb",
+    "size": 67208130,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.linux-armv6l.tar.gz",
+    "os": "linux",
+    "arch": "armv6l",
+    "version": "go1.27.5",
+    "sha256": "405cb7f96e3be002c3751cff0ee4ac18a64358e3bb7c4a33321e91efbaca8b66",
+    "size": 69182723,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.linux-loong64.tar.gz",
+    "os": "linux",
+    "arch": "loong64",
+    "version": "go1.27.5",
+    "sha256": "c0adcc7dac98c56e33c4f988a740fe25e87366ea7d4954a489da968238910cae",
+    "size": 68737675,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.linux-mips.tar.gz",
+    "os": "linux",
+    "arch": "mips",
+    "version": "go1.27.5",
+    "sha256": "7cd9ad7d0ac0a5b825c8f88fe9abe6a6209d2de461c8d10d7d20bd0537fe2ae8",
+    "size": 66814504,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.linux-mips64.tar.gz",
+    "os": "linux",
+    "arch": "mips64",
+    "version": "go1.27.5",
+    "sha256": "be44d656f71c79e821faabf0f71a480821e7f4ede3d94b98646f5c27b5ddff7a",
+    "size": 66435484,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.linux-mips64le.tar.gz",
+    "os": "linux",
+    "arch": "mips64le",
+    "version": "go1.27.5",
+    "sha256": "d420635ce9d176801db296f4fc4e9d46d6aea5acefa07fa7371411fc2d527002",
+    "size": 66098252,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.linux-mipsle.tar.gz",
+    "os": "linux",
+    "arch": "mipsle",
+    "version": "go1.27.5",
+    "sha256": "8b0bb6eb0aec692d07da0cec224264c434bb17b1589aeabcb1452ba1b83e27ca",
+    "size": 66597826,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.linux-ppc64.tar.gz",
+    "os": "linux",
+    "arch": "ppc64",
+    "version": "go1.27.5",
+    "sha256": "7a357bf9f8f20fca2a4b50c25ae7396702e77b0bb34f178b44a036f7b23a603b",
+    "size": 68065777,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.linux-ppc64le.tar.gz",
+    "os": "linux",
+    "arch": "ppc64le",
+    "version": "go1.27.5",
+    "sha256": "2583e61e6f328806a95eada232b016ef845e8ee0623c71d796873a6da2fe4085",
+    "size": 68002946,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.linux-riscv64.tar.gz",
+    "os": "linux",
+    "arch": "riscv64",
+    "version": "go1.27.5",
+    "sha256": "ee1248d3a7674e01d2d28845a7a81c7e8b00d7ce5552043c2ed51363fdb27097",
+    "size": 68792014,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.linux-s390x.tar.gz",
+    "os": "linux",
+    "arch": "s390x",
+    "version": "go1.27.5",
+    "sha256": "8c5e9f9734743ec4a34ff91fd3fb6a86343b889d3f28fda409917f1c6e946fa3",
+    "size": 69793676,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.netbsd-386.tar.gz",
+    "os": "netbsd",
+    "arch": "386",
+    "version": "go1.27.5",
+    "sha256": "2fa877a1ca5c5081566346da6543d261b8daeeb40eeda7d4aa4c88a0e3f8ba9b",
+    "size": 68493495,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.netbsd-amd64.tar.gz",
+    "os": "netbsd",
+    "arch": "amd64",
+    "version": "go1.27.5",
+    "sha256": "52108252eb31e4042110a16e28d336ad0762f59bef331ebc3f8a60961bd157c4",
+    "size": 70375787,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.netbsd-arm.tar.gz",
+    "os": "netbsd",
+    "arch": "arm",
+    "version": "go1.27.5",
+    "sha256": "b20798ab561a9349b91653d3d459720ccc89b7a6603feacfe0daa254595e5e15",
+    "size": 68529877,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.netbsd-arm64.tar.gz",
+    "os": "netbsd",
+    "arch": "arm64",
+    "version": "go1.27.5",
+    "sha256": "e6d02f7457de25775bac973b88e16b2bce65028db150d2ffc14312d068a8d8cc",
+    "size": 66850931,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.openbsd-386.tar.gz",
+    "os": "openbsd",
+    "arch": "386",
+    "version": "go1.27.5",
+    "sha256": "ae9a923ec247638a8d5c6a7afbd7a04f30816b8d7f2778bbcf0deab7a06e96c1",
+    "size": 68299978,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.openbsd-amd64.tar.gz",
+    "os": "openbsd",
+    "arch": "amd64",
+    "version": "go1.27.5",
+    "sha256": "5232f04604393d07e1935d9cfc4a501e01b24cf622a01a200e3e768714859d30",
+    "size": 70170538,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.openbsd-arm.tar.gz",
+    "os": "openbsd",
+    "arch": "arm",
+    "version": "go1.27.5",
+    "sha256": "5f8ce9e1bbac33c664a5f08557124c4971fcfa9c6262e9496bd03f508dec6344",
+    "size": 68326958,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.openbsd-arm64.tar.gz",
+    "os": "openbsd",
+    "arch": "arm64",
+    "version": "go1.27.5",
+    "sha256": "5fb52ce3b0d120a9ac9ffdab7983eb36bd55b223ce7c40b8b874839941138e49",
+    "size": 66669366,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.openbsd-ppc64.tar.gz",
+    "os": "openbsd",
+    "arch": "ppc64",
+    "version": "go1.27.5",
+    "sha256": "ad448586e4642c333c16fd36c1a88419a772e834ef1559a07bcfefc9ccbf5e27",
+    "size": 67426714,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.openbsd-riscv64.tar.gz",
+    "os": "openbsd",
+    "arch": "riscv64",
+    "version": "go1.27.5",
+    "sha256": "3f28ea19e9889688740eff7242dcfb847a0e9ca5339e7ae9c6320271fe49638b",
+    "size": 68270482,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.plan9-386.tar.gz",
+    "os": "plan9",
+    "arch": "386",
+    "version": "go1.27.5",
+    "sha256": "9279a35b74baefdde5a4057a7d5e2633f664fe227079f91e0ed819bf13f0a968",
+    "size": 67286069,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.plan9-amd64.tar.gz",
+    "os": "plan9",
+    "arch": "amd64",
+    "version": "go1.27.5",
+    "sha256": "4e68221ac2e0e83fef074519599b887984846bcb774f2c60cf97bfd2e8fe6c6a",
+    "size": 69202244,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.plan9-arm.tar.gz",
+    "os": "plan9",
+    "arch": "arm",
+    "version": "go1.27.5",
+    "sha256": "d712d37204797344572ec2dda916dc2c58dd672c34eee0765c73210d26128195",
+    "size": 67329500,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.solaris-amd64.tar.gz",
+    "os": "solaris",
+    "arch": "amd64",
+    "version": "go1.27.5",
+    "sha256": "23819e5fe8916ba9708985708a89f28fe9187e22af4cb9c4fe1687e3bda64598",
+    "size": 70239539,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.windows-386.zip",
+    "os": "windows",
+    "arch": "386",
+    "version": "go1.27.5",
+    "sha256": "7c9012d8203902d3298d1a9ec9a619a25c49fd98721fdd2fe5e657cfd72684aa",
+    "size": 77924216,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.windows-386.msi",
+    "os": "windows",
+    "arch": "386",
+    "version": "go1.27.5",
+    "sha256": "dda2cb6cf4ff42c9e6a342731a67871e0056619439c450577cb3f9c14fc5a0ec",
+    "size": 64802816,
+    "kind": "installer"
+   },
+   {
+    "filename": "go1.27.5.windows-amd64.zip",
+    "os": "windows",
+    "arch": "amd64",
+    "version": "go1.27.5",
+    "sha256": "d32fac0b088b92c35df5c230fd5e8a71f3b68c5196c5c53dd349cbcb989e1847",
+    "size": 79174232,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.windows-amd64.msi",
+    "os": "windows",
+    "arch": "amd64",
+    "version": "go1.27.5",
+    "sha256": "aa4ca18ae9a33bf7b2ef598cd761df627b8b20f1eca38b9e45ea57e65fd3d164",
+    "size": 66338816,
+    "kind": "installer"
+   },
+   {
+    "filename": "go1.27.5.windows-arm64.zip",
+    "os": "windows",
+    "arch": "arm64",
+    "version": "go1.27.5",
+    "sha256": "b7e41817ec8dac63a69df507c489b0ea4d958e7fd14fd16e2cf3656b14abf2ef",
+    "size": 75269911,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.27.5.windows-arm64.msi",
+    "os": "windows",
+    "arch": "arm64",
+    "version": "go1.27.5",
+    "sha256": "85f7cddee657510afec1bc9f2988c1cc3ddf968fee9a8cdb8e22d7f7d237a295",
+    "size": 63770624,
+    "kind": "installer"
+   }
+  ]
+ },
+ {
   "version": "go1.27.4",
   "stable": true,
   "files": [
@@ -3283,6 +3694,417 @@
     "version": "go1.27rc1",
     "sha256": "bd9333eb6b9a31efd8c5625240127066e276e939e99dc3e1d960aa37513da7d5",
     "size": 63479808,
+    "kind": "installer"
+   }
+  ]
+ },
+ {
+  "version": "go1.26.12",
+  "stable": true,
+  "files": [
+   {
+    "filename": "go1.26.12.src.tar.gz",
+    "os": "",
+    "arch": "",
+    "version": "go1.26.12",
+    "sha256": "7ba849c2d7d0c485c79be44670a3693106e6c16adb373d8d50f92f5bd1003c01",
+    "size": 34253464,
+    "kind": "source"
+   },
+   {
+    "filename": "go1.26.12.aix-ppc64.tar.gz",
+    "os": "aix",
+    "arch": "ppc64",
+    "version": "go1.26.12",
+    "sha256": "b49ff56d9467b67bd24f18107afd5bae0bb648499b1dfd581e651d8e0b317a42",
+    "size": 65713483,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.darwin-amd64.tar.gz",
+    "os": "darwin",
+    "arch": "amd64",
+    "version": "go1.26.12",
+    "sha256": "2fe7122cfcb50fd1e41e804402900c9ff142bd00aa9e4ffaa0de4f0340b0b5e6",
+    "size": 67991455,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.darwin-amd64.pkg",
+    "os": "darwin",
+    "arch": "amd64",
+    "version": "go1.26.12",
+    "sha256": "3f56382e6513392e9db6e64a0fc7e3c490cf0d15003e029fa4d60c3c5df7fb4c",
+    "size": 69332506,
+    "kind": "installer"
+   },
+   {
+    "filename": "go1.26.12.darwin-arm64.tar.gz",
+    "os": "darwin",
+    "arch": "arm64",
+    "version": "go1.26.12",
+    "sha256": "8b4ad658d0e26c675a8ea1577dd19720e0abaa71d1b74745fb780e271889674d",
+    "size": 64828905,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.darwin-arm64.pkg",
+    "os": "darwin",
+    "arch": "arm64",
+    "version": "go1.26.12",
+    "sha256": "779e66cc7ee5622debb051630a1f17deff16e2e5bcced25f17cca3be3d2662fc",
+    "size": 66038888,
+    "kind": "installer"
+   },
+   {
+    "filename": "go1.26.12.dragonfly-amd64.tar.gz",
+    "os": "dragonfly",
+    "arch": "amd64",
+    "version": "go1.26.12",
+    "sha256": "ec76646e9fb205320bbf8a2a11e20c0dd6d02fce7c6c1591ed1333d76b140c97",
+    "size": 66697760,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.freebsd-386.tar.gz",
+    "os": "freebsd",
+    "arch": "386",
+    "version": "go1.26.12",
+    "sha256": "590f6893f6e5dd1ff38383c462675fb43083f1243eac26517126588d1c97987a",
+    "size": 65087380,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.freebsd-amd64.tar.gz",
+    "os": "freebsd",
+    "arch": "amd64",
+    "version": "go1.26.12",
+    "sha256": "4e2a73c377535e76c5ec9cb6c0f8876c702df77c71bd92572cd23e3104269403",
+    "size": 66785348,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.freebsd-arm.tar.gz",
+    "os": "freebsd",
+    "arch": "arm",
+    "version": "go1.26.12",
+    "sha256": "48179a936c5a900df02cb6c0f8e397f162a47bf3bca7b6b4e7a67a5b80c85ed3",
+    "size": 65090881,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.freebsd-arm64.tar.gz",
+    "os": "freebsd",
+    "arch": "arm64",
+    "version": "go1.26.12",
+    "sha256": "4ac96a50e3430cd55e6b49e3b39d8e40db345566f14154d3348c509a82b8ee8e",
+    "size": 63702201,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.illumos-amd64.tar.gz",
+    "os": "illumos",
+    "arch": "amd64",
+    "version": "go1.26.12",
+    "sha256": "dc92c53e249b054c8edda01c21ad6042b117fc182cd64e135fbee33a5d8385ca",
+    "size": 66592535,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.linux-386.tar.gz",
+    "os": "linux",
+    "arch": "386",
+    "version": "go1.26.12",
+    "sha256": "27c90290e0dd678741bf3d517e2b7b846b1e4e1239dd6e58ac26064f7e93239a",
+    "size": 65436375,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.linux-amd64.tar.gz",
+    "os": "linux",
+    "arch": "amd64",
+    "version": "go1.26.12",
+    "sha256": "625e6b3f7170876645a980a9c5813c1bba8b3182ba2d06f002b8dcbb599b9f1f",
+    "size": 67114759,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.linux-arm64.tar.gz",
+    "os": "linux",
+    "arch": "arm64",
+    "version": "go1.26.12",
+    "sha256": "f9d17b1a3568a74cf5ff519f43de64dd6b90460fb0fc875324b3df8aba991428",
+    "size": 64002990,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.linux-armv6l.tar.gz",
+    "os": "linux",
+    "arch": "armv6l",
+    "version": "go1.26.12",
+    "sha256": "b74cda955e76d84e418ab126fb8f2c4deeecb182230e36e5e33851d316d9f5b7",
+    "size": 65658512,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.linux-loong64.tar.gz",
+    "os": "linux",
+    "arch": "loong64",
+    "version": "go1.26.12",
+    "sha256": "c2d6af05936d8bd2800f18e2e4d8c226baf063d6db14518c9627ffa2aea0fe04",
+    "size": 65375972,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.linux-mips.tar.gz",
+    "os": "linux",
+    "arch": "mips",
+    "version": "go1.26.12",
+    "sha256": "13979028bdcf201bce439326723dbadff8bd974e092f1723c23581d8ce70c996",
+    "size": 63355197,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.linux-mips64.tar.gz",
+    "os": "linux",
+    "arch": "mips64",
+    "version": "go1.26.12",
+    "sha256": "e49421267a4c20338b38670c1eb9119f435e26ca5e3ffb6947c5dc55e10ae20c",
+    "size": 63034187,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.linux-mips64le.tar.gz",
+    "os": "linux",
+    "arch": "mips64le",
+    "version": "go1.26.12",
+    "sha256": "63c8899251361d02e05e7567f4bb306e5039232771226db029a119c687eb383f",
+    "size": 62690414,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.linux-mipsle.tar.gz",
+    "os": "linux",
+    "arch": "mipsle",
+    "version": "go1.26.12",
+    "sha256": "c14252257a33ad301020db5912532234927612d2d54bcd27730cf8c90a81056d",
+    "size": 63152021,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.linux-ppc64.tar.gz",
+    "os": "linux",
+    "arch": "ppc64",
+    "version": "go1.26.12",
+    "sha256": "ec71729a6ba8793195c06cac9e7c5f1b8e233c98f3e387440cadbfbfc595b963",
+    "size": 64665414,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.linux-ppc64le.tar.gz",
+    "os": "linux",
+    "arch": "ppc64le",
+    "version": "go1.26.12",
+    "sha256": "8e4067a1923b4410b7b988850276c150d35305bc771bbab49328c53723f8b304",
+    "size": 64696584,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.linux-riscv64.tar.gz",
+    "os": "linux",
+    "arch": "riscv64",
+    "version": "go1.26.12",
+    "sha256": "8894082f552e989c102fff81ad206a5ee7afcd436e31fc20dbb32cdff42f7954",
+    "size": 64980860,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.linux-s390x.tar.gz",
+    "os": "linux",
+    "arch": "s390x",
+    "version": "go1.26.12",
+    "sha256": "92421d83e1b15eb3fc18cd2028aaebaff77cf22ece79e8bd6b608d584f19f4f8",
+    "size": 66272760,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.netbsd-386.tar.gz",
+    "os": "netbsd",
+    "arch": "386",
+    "version": "go1.26.12",
+    "sha256": "49ccdb176db126f42c5b6e6915b9d1bd2b44e62f61f3b96eec7d26e5906deb7e",
+    "size": 65001080,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.netbsd-amd64.tar.gz",
+    "os": "netbsd",
+    "arch": "amd64",
+    "version": "go1.26.12",
+    "sha256": "23d53d6aa6fbac86caad10e720650454c2f362c0bdf860b434a5e2a6ce378449",
+    "size": 66704082,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.netbsd-arm.tar.gz",
+    "os": "netbsd",
+    "arch": "arm",
+    "version": "go1.26.12",
+    "sha256": "dfd303767914349e87e8f87e7a14ca8b109051b9390b58bce470fb953dc54064",
+    "size": 65015370,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.netbsd-arm64.tar.gz",
+    "os": "netbsd",
+    "arch": "arm64",
+    "version": "go1.26.12",
+    "sha256": "a768701ed07e470f79951ba1aa72395f416d7a45da8a2df4980c06608b4b96e0",
+    "size": 63630830,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.openbsd-386.tar.gz",
+    "os": "openbsd",
+    "arch": "386",
+    "version": "go1.26.12",
+    "sha256": "3e6b4f671a09e0e26c1e6c9a4e66064058b47f18859e8e61c812e948ca013a0e",
+    "size": 64811258,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.openbsd-amd64.tar.gz",
+    "os": "openbsd",
+    "arch": "amd64",
+    "version": "go1.26.12",
+    "sha256": "7fe061d7a5a402ff452e75dbffbb64e58e6452a0454c224d30f67e181ce7f693",
+    "size": 66509267,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.openbsd-arm.tar.gz",
+    "os": "openbsd",
+    "arch": "arm",
+    "version": "go1.26.12",
+    "sha256": "a0f49a48c0b7d49263ef29008d244581dc7c0244098ab4bdda99a99082dc535d",
+    "size": 64814908,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.openbsd-arm64.tar.gz",
+    "os": "openbsd",
+    "arch": "arm64",
+    "version": "go1.26.12",
+    "sha256": "f35712fd701bf68aa2da94424dfb1d443b4e96438d02df42881ec4c1af8c6367",
+    "size": 63443651,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.openbsd-ppc64.tar.gz",
+    "os": "openbsd",
+    "arch": "ppc64",
+    "version": "go1.26.12",
+    "sha256": "cc8d53717374ee0b4e711201c3fdc56920f36f39832e69c5b08fabcaa6b1d900",
+    "size": 64119750,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.openbsd-riscv64.tar.gz",
+    "os": "openbsd",
+    "arch": "riscv64",
+    "version": "go1.26.12",
+    "sha256": "0c8f9baa2fb321f2e4704ef8b8ee5bb40c9a68a4660356b34cf1e0ad134d8cba",
+    "size": 64447890,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.plan9-386.tar.gz",
+    "os": "plan9",
+    "arch": "386",
+    "version": "go1.26.12",
+    "sha256": "604cd3120548f13af696786f0b16d51453c011ab840c7680b04366b08b60b6fd",
+    "size": 63845063,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.plan9-amd64.tar.gz",
+    "os": "plan9",
+    "arch": "amd64",
+    "version": "go1.26.12",
+    "sha256": "a39ca9e2d063134ca56636f6d8f6f0418fa1590b72c8a98a9752cfb1fbb91b2c",
+    "size": 65590397,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.plan9-arm.tar.gz",
+    "os": "plan9",
+    "arch": "arm",
+    "version": "go1.26.12",
+    "sha256": "d4ce715d0096eb4311b98c3a87191cfd2be8be95a1576e001681145912e1b22d",
+    "size": 63855596,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.solaris-amd64.tar.gz",
+    "os": "solaris",
+    "arch": "amd64",
+    "version": "go1.26.12",
+    "sha256": "1832f6d5f2758bb5d9b9553a4b6430229ab28fc9c91ca6befa9e3077f2e7a20d",
+    "size": 66580476,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.windows-386.zip",
+    "os": "windows",
+    "arch": "386",
+    "version": "go1.26.12",
+    "sha256": "e767725f5121ce79b2a44b4940c75afda141d3a51d620ee7ac4f8ad44a252cce",
+    "size": 73984334,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.windows-386.msi",
+    "os": "windows",
+    "arch": "386",
+    "version": "go1.26.12",
+    "sha256": "d1da1e5e580d672564ef23e167568b15697322ff5485904de0248289157c7ee7",
+    "size": 60993536,
+    "kind": "installer"
+   },
+   {
+    "filename": "go1.26.12.windows-amd64.zip",
+    "os": "windows",
+    "arch": "amd64",
+    "version": "go1.26.12",
+    "sha256": "9c7ccefaccc9865cc5493fb02f6eddc053d45acbc6e86f30ab6c400613d7fcf4",
+    "size": 75203661,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.windows-amd64.msi",
+    "os": "windows",
+    "arch": "amd64",
+    "version": "go1.26.12",
+    "sha256": "032073f27c781473b80f07b37301959e7d92545ae784437f555329383072dcc7",
+    "size": 62435328,
+    "kind": "installer"
+   },
+   {
+    "filename": "go1.26.12.windows-arm64.zip",
+    "os": "windows",
+    "arch": "arm64",
+    "version": "go1.26.12",
+    "sha256": "c197d382c02a4f74f1d693fd055d8901d485457f8509c3ddd07a445635d86ef3",
+    "size": 71712853,
+    "kind": "archive"
+   },
+   {
+    "filename": "go1.26.12.windows-arm64.msi",
+    "os": "windows",
+    "arch": "arm64",
+    "version": "go1.26.12",
+    "sha256": "481016dacf4915b4fbcd58b3a1c75b1a826ed066ae36cd52758e468b24e6df3e",
+    "size": 60149760,
     "kind": "installer"
    }
   ]
